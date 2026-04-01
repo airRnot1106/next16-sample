@@ -2,11 +2,13 @@
   "name": "next16-sample",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "format": "oxfmt"
   },
   "dependencies": {
     "next": "16.2.2",
@@ -21,6 +23,7 @@
     "babel-plugin-react-compiler": "1.0.0",
     "eslint": "^9",
     "eslint-config-next": "16.2.2",
+    "oxfmt": "^0.43.0",
     "tailwindcss": "^4",
     "typescript": "^5"
   }
