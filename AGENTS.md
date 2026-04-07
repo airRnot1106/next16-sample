@@ -10,5 +10,6 @@ This version has breaking changes — APIs, conventions, and file structure may 
 
 After completing a React/Next.js implementation task:
 
+1. Run `pnpm check` to verify type correctness.
 1. Invoke the `/react-doctor` skill to review for issues.
 1. Invoke the `/bundle-analyzer` skill to check for large modules.
