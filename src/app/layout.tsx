@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 
-import { MswProvider } from '../libs/msw/msw-provider';
+import { MswProvider } from '../lib/msw/msw-provider';
 import './globals.css';
 
 export const metadata: Metadata = {
