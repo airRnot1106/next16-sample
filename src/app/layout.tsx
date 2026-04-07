@@ -14,7 +14,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html className="h-full" lang="en">
+    <html className="h-full" lang="ja">
       <body className="flex min-h-full flex-col">
         <MswProvider>{children}</MswProvider>
       </body>
