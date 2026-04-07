@@ -1,6 +1,10 @@
 pre-commit:
   parallel: true
   commands:
+    gitleaks:
+      glob: '*'
+      run: gitleaks git --pre-commit --redact --staged --verbose
+
     lint-code:
       glob: '*.{js,cjs,mjs,ts,cts,mts}'
       run: pnpm oxlint --type-aware --type-check --fix {staged_files}
