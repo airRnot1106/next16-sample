@@ -5,6 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "next dev",
+    "analyze": "next experimental-analyze",
+    "analyze:output": "next experimental-analyze --output",
     "build": "next build",
     "start": "next start",
     "lint": "run-p lint:*",

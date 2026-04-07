@@ -8,4 +8,7 @@ This version has breaking changes — APIs, conventions, and file structure may 
 
 ## Review Checklist for Agents
 
-After completing a React/Next.js implementation task, invoke the `/react-doctor` skill to review for issues before considering the task done.
+After completing a React/Next.js implementation task:
+
+1. Invoke the `/react-doctor` skill to review for issues.
+1. Invoke the `/bundle-analyzer` skill to check for large modules.
