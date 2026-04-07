@@ -1,8 +1,10 @@
-onlyBuiltDependencies:
-  - lefthook
 ignoredBuiltDependencies:
   - esbuild
   - msw
   - sharp
   - unrs-resolver
 minimumReleaseAge: 2880
+onlyBuiltDependencies:
+  - '@prisma/engines'
+  - lefthook
+  - prisma

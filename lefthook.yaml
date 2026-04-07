@@ -15,9 +15,14 @@ pre-commit:
       run: pnpm markuplint {staged_files} --fix --problem-only
       stage_fixed: true
 
-    format:
+    format-code:
       glob: '*.{html,css,js,cjs,mjs,ts,cts,mts,jsx,tsx,json,yml,yaml,md}'
       run: pnpm oxfmt --no-error-on-unmatched-pattern {staged_files}
+      stage_fixed: true
+
+    format-prisma:
+      glob: 'prisma/schema.prisma'
+      run: pnpm prisma format
       stage_fixed: true
 
     gha:
