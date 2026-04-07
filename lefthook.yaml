@@ -19,3 +19,7 @@ pre-commit:
       glob: '*.{html,css,js,cjs,mjs,ts,cts,mts,jsx,tsx,json,yml,yaml,md}'
       run: pnpm oxfmt --no-error-on-unmatched-pattern {staged_files}
       stage_fixed: true
+
+    gha:
+      glob: '.github/workflows/*.{yml,yaml}'
+      run: 'pinact run {staged_files} -u --min-age 7 && ghalint run && actionlint {staged_files}'

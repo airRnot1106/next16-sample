@@ -1,2 +1,5 @@
 [tools]
+actionlint = "latest"
+ghalint = "latest"
 gitleaks = "latest"
+pinact = "latest"
