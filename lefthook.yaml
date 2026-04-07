@@ -1,0 +1,17 @@
+pre-commit:
+  parallel: true
+  commands:
+    lint-code:
+      glob: '*.{js,cjs,mjs,ts,cts,mts}'
+      run: pnpm oxlint --type-aware --type-check --fix {staged_files}
+      stage_fixed: true
+
+    lint-markup:
+      glob: '*.{html,jsx,tsx}'
+      run: pnpm markuplint {staged_files} --fix --problem-only
+      stage_fixed: true
+
+    format:
+      glob: '*.{html,css,js,cjs,mjs,ts,cts,mts,jsx,tsx,json,yml,yaml,md}'
+      run: pnpm oxfmt --no-error-on-unmatched-pattern {staged_files}
+      stage_fixed: true
