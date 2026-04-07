@@ -1,4 +1,5 @@
 ignoredBuiltDependencies:
+  - msw
   - sharp
   - unrs-resolver
 minimumReleaseAge: 2880
